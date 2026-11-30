@@ -2138,16 +2138,17 @@ section { padding: 100px 0; }
   }
 
   html {
-    font-size: 12.5px !important;
+    font-size: 11.5px !important;
   }
 
   body {
-    line-height: 1.5 !important;
+    line-height: 1.45 !important;
+    background: var(--cream) !important;
   }
 
   .container {
     max-width: 100% !important;
-    padding: 0 12px !important;
+    padding: 0 10px !important;
   }
 
   .navbar,
@@ -2166,27 +2167,33 @@ section { padding: 100px 0; }
   }
 
   section {
-    padding: 24px 0 !important;
+    padding: 20px 0 !important;
+    overflow: hidden !important;
   }
 
   .section-header {
-    margin-bottom: 20px !important;
+    margin-bottom: 16px !important;
     break-after: avoid;
     page-break-after: avoid;
   }
 
-  /* Restore desktop landscape grids (override max-width: 1024px) */
+  /* Page 1: Hero fits cleanly as a full Landscape cover page */
   .hero {
-    min-height: auto !important;
-    padding-top: 12px !important;
-    padding-bottom: 24px !important;
+    min-height: 176mm !important;
+    padding: 10px 0 !important;
+    display: flex !important;
+    align-items: center !important;
+    break-after: page;
+    page-break-after: always;
+    overflow: hidden !important;
   }
 
   .hero-container {
-    grid-template-columns: 1.2fr 0.8fr !important;
+    grid-template-columns: 1.25fr 0.75fr !important;
     text-align: left !important;
-    padding: 16px 12px 20px !important;
-    gap: 28px !important;
+    padding: 8px 10px !important;
+    gap: 24px !important;
+    align-items: center !important;
   }
 
   .hero-image {
@@ -2201,69 +2208,152 @@ section { padding: 100px 0; }
     justify-content: flex-start !important;
   }
 
+  .hero-stats {
+    margin-top: 16px !important;
+  }
+
   .id-card-wrap {
-    max-width: 260px !important;
-    padding-top: 14px !important;
+    max-width: 240px !important;
+    padding-top: 10px !important;
   }
 
   .id-card {
-    max-width: 260px !important;
+    max-width: 240px !important;
   }
 
   .id-card-photo-hero {
-    height: 205px !important;
+    height: 185px !important;
   }
 
+  /* About */
   .about-grid {
-    grid-template-columns: 0.85fr 1.4fr !important;
-    gap: 28px !important;
+    grid-template-columns: 0.8fr 1.45fr !important;
+    gap: 24px !important;
+    align-items: center !important;
   }
 
   .about-img-inner {
-    width: 210px !important;
-    height: 265px !important;
+    width: 195px !important;
+    height: 245px !important;
+  }
+
+  /* Timeline (Education & Experience) */
+  .timeline::before {
+    left: 50% !important;
+  }
+
+  .timeline-item {
+    padding-right: calc(50% + 32px) !important;
+    padding-left: 0 !important;
+    justify-content: flex-end !important;
+    margin-bottom: 16px !important;
+  }
+
+  .timeline-item-right {
+    padding-right: 0 !important;
+    padding-left: calc(50% + 32px) !important;
+    justify-content: flex-start !important;
+  }
+
+  .timeline-icon {
+    left: 50% !important;
+    width: 40px !important;
+    height: 40px !important;
+    font-size: 0.95rem !important;
+    top: 16px !important;
+  }
+
+  .timeline-card {
+    padding: 14px 18px !important;
+    max-width: 100% !important;
+  }
+
+  /* Skills */
+  .skills {
+    break-inside: avoid;
+    page-break-inside: avoid;
   }
 
   .skills-grid {
     grid-template-columns: 1fr 1fr !important;
-    gap: 24px !important;
+    gap: 20px !important;
+  }
+
+  .skill-cards {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    gap: 8px !important;
   }
 
   .soft-skill-cards {
     grid-template-columns: repeat(2, 1fr) !important;
-    gap: 12px !important;
+    gap: 10px !important;
+  }
+
+  .soft-card {
+    padding: 12px !important;
+  }
+
+  /* Certifications */
+  .certifications {
+    break-inside: avoid;
+    page-break-inside: avoid;
   }
 
   .cert-grid {
     grid-template-columns: 1fr 1fr !important;
-    gap: 20px !important;
+    gap: 18px !important;
   }
 
+  .cert-card {
+    padding: 16px !important;
+  }
+
+  /* Projects: 3-column neat grid */
   .projects-grid {
     grid-template-columns: repeat(3, 1fr) !important;
-    gap: 14px !important;
+    gap: 12px !important;
   }
 
   .project-card {
-    padding: 16px !important;
+    padding: 14px !important;
+  }
+
+  .project-desc {
+    font-size: 0.82rem !important;
+    line-height: 1.45 !important;
+    margin-bottom: 10px !important;
+  }
+
+  /* Contact & Footer */
+  .contact {
+    break-inside: avoid;
+    page-break-inside: avoid;
   }
 
   .contact-grid {
     grid-template-columns: 1fr 1.4fr !important;
-    gap: 28px !important;
+    gap: 24px !important;
+  }
+
+  .contact-card,
+  .contact-form-wrap {
+    padding: 18px !important;
   }
 
   .footer {
-    padding: 28px 0 18px !important;
+    padding: 22px 0 14px !important;
+    break-inside: avoid;
+    page-break-inside: avoid;
   }
 
   .footer-content {
     grid-template-columns: 2fr 1fr 1fr !important;
-    gap: 24px !important;
-    padding-bottom: 20px !important;
+    gap: 20px !important;
+    padding-bottom: 16px !important;
   }
 
-  /* Avoid awkward page splits inside cards */
+  /* Prevent mid-card breaks */
   .project-card,
   .timeline-item,
   .timeline-card,
