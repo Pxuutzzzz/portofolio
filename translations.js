@@ -10,7 +10,8 @@ const translations = {
       certifications: "Certifications",
       projects: "Projects",
       experience: "Experience",
-      contact: "Contact"
+      contact: "Contact",
+      download_cv: '<i class="fas fa-download"></i><span>Download CV</span>'
     },
 
     // Hero Section
@@ -28,7 +29,8 @@ const translations = {
       card_verified: '<i class="fas fa-check-circle"></i> VERIFIED',
       card_role: "S1 Information Technology",
       card_status: '<span class="pulse-dot graduated"></span> Graduated',
-      scroll: "Scroll"
+      scroll: "Scroll",
+      btn_download: '<i class="fas fa-file-arrow-down"></i> Download CV'
     },
 
     // About Section
@@ -215,7 +217,8 @@ const translations = {
       certifications: "Sertifikasi",
       projects: "Proyek",
       experience: "Pengalaman",
-      contact: "Kontak"
+      contact: "Kontak",
+      download_cv: '<i class="fas fa-download"></i><span>Download CV</span>'
     },
 
     // Hero Section
@@ -233,7 +236,8 @@ const translations = {
       card_verified: '<i class="fas fa-check-circle"></i> TERVERIFIKASI',
       card_role: "S1 Teknologi Informasi",
       card_status: '<span class="pulse-dot graduated"></span> Lulus (Alumni)',
-      scroll: "Gulir"
+      scroll: "Gulir",
+      btn_download: '<i class="fas fa-file-arrow-down"></i> Unduh CV'
     },
 
     // About Section
