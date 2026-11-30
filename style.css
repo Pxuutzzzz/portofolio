@@ -2123,3 +2123,53 @@ section { padding: 100px 0; }
   .id-name { font-size: 1.1rem; }
   .id-role { font-size: 0.74rem; }
 }
+
+/* ===== PRINT / DOWNLOAD PORTFOLIO STYLES ===== */
+@media print {
+  @page {
+    size: A4;
+    margin: 10mm;
+  }
+
+  *, *::before, *::after {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  .navbar,
+  .scroll-indicator,
+  .back-to-top,
+  .btn-download,
+  .btn-download-cv {
+    display: none !important;
+  }
+
+  [data-aos] {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+
+  section {
+    padding: 36px 0 !important;
+  }
+
+  .hero {
+    min-height: auto !important;
+    padding-top: 20px !important;
+    padding-bottom: 36px !important;
+  }
+
+  .project-card,
+  .timeline-card,
+  .cert-card,
+  .skill-card,
+  .soft-card,
+  .id-card-wrap,
+  .about-img-card,
+  .contact-card,
+  .contact-form-wrap {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}

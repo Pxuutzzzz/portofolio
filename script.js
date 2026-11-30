@@ -379,3 +379,32 @@ if (idCardWrap && idCard && window.matchMedia('(pointer: fine)').matches) {
     idCard.style.transform = '';
   });
 }
+
+// ===== DOWNLOAD PORTFOLIO (PRINT TO PDF) =====
+function downloadPortfolio() {
+  // Ensure all scroll-animated elements are visible before printing
+  document.querySelectorAll('[data-aos]').forEach(el => {
+    el.classList.add('aos-animate');
+    el.style.opacity = '1';
+    el.style.transform = 'none';
+  });
+
+  // Ensure all project cards are shown when downloading the full portfolio
+  const allFilterBtn = document.querySelector('.filter-btn[data-filter="all"]');
+  if (allFilterBtn && !allFilterBtn.classList.contains('active')) {
+    allFilterBtn.click();
+  }
+
+  const originalTitle = document.title;
+  document.title = 'Putri_Indah_Cahyani_Portfolio';
+
+  const restoreTitle = () => {
+    document.title = originalTitle;
+    window.removeEventListener('afterprint', restoreTitle);
+  };
+  window.addEventListener('afterprint', restoreTitle);
+
+  setTimeout(() => {
+    window.print();
+  }, 150);
+}
