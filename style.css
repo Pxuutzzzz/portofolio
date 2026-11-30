@@ -1,4 +1,4 @@
-﻿/* ===== CSS VARIABLES ===== */
+/* ===== CSS VARIABLES ===== */
 :root {
   --pink-light: #fce4ec;
   --pink-soft: #f8c8dc;
@@ -2128,7 +2128,7 @@ section { padding: 100px 0; }
 @media print {
   @page {
     size: A4 landscape;
-    margin: 10mm;
+    margin: 10mm 12mm;
   }
 
   *, *::before, *::after {
@@ -2136,11 +2136,25 @@ section { padding: 100px 0; }
     print-color-adjust: exact !important;
   }
 
+  html {
+    font-size: 12.5px !important;
+  }
+
+  body {
+    line-height: 1.5 !important;
+  }
+
+  .container {
+    max-width: 100% !important;
+    padding: 0 12px !important;
+  }
+
   .navbar,
   .scroll-indicator,
   .back-to-top,
   .btn-download,
-  .btn-download-cv {
+  .btn-download-cv,
+  .project-filters {
     display: none !important;
   }
 
@@ -2151,20 +2165,111 @@ section { padding: 100px 0; }
   }
 
   section {
-    padding: 36px 0 !important;
+    padding: 24px 0 !important;
   }
 
+  .section-header {
+    margin-bottom: 20px !important;
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
+  /* Restore desktop landscape grids (override max-width: 1024px) */
   .hero {
     min-height: auto !important;
-    padding-top: 20px !important;
-    padding-bottom: 36px !important;
+    padding-top: 12px !important;
+    padding-bottom: 24px !important;
   }
 
+  .hero-container {
+    grid-template-columns: 1.2fr 0.8fr !important;
+    text-align: left !important;
+    padding: 16px 12px 20px !important;
+    gap: 28px !important;
+  }
+
+  .hero-image {
+    order: 0 !important;
+    display: flex !important;
+    justify-content: center !important;
+  }
+
+  .hero-badge,
+  .hero-buttons,
+  .hero-stats {
+    justify-content: flex-start !important;
+  }
+
+  .id-card-wrap {
+    max-width: 260px !important;
+    padding-top: 14px !important;
+  }
+
+  .id-card {
+    max-width: 260px !important;
+  }
+
+  .id-card-photo-hero {
+    height: 205px !important;
+  }
+
+  .about-grid {
+    grid-template-columns: 0.85fr 1.4fr !important;
+    gap: 28px !important;
+  }
+
+  .about-img-inner {
+    width: 210px !important;
+    height: 265px !important;
+  }
+
+  .skills-grid {
+    grid-template-columns: 1fr 1fr !important;
+    gap: 24px !important;
+  }
+
+  .soft-skill-cards {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 12px !important;
+  }
+
+  .cert-grid {
+    grid-template-columns: 1fr 1fr !important;
+    gap: 20px !important;
+  }
+
+  .projects-grid {
+    grid-template-columns: repeat(3, 1fr) !important;
+    gap: 14px !important;
+  }
+
+  .project-card {
+    padding: 16px !important;
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr 1.4fr !important;
+    gap: 28px !important;
+  }
+
+  .footer {
+    padding: 28px 0 18px !important;
+  }
+
+  .footer-content {
+    grid-template-columns: 2fr 1fr 1fr !important;
+    gap: 24px !important;
+    padding-bottom: 20px !important;
+  }
+
+  /* Avoid awkward page splits inside cards */
   .project-card,
+  .timeline-item,
   .timeline-card,
   .cert-card,
   .skill-card,
   .soft-card,
+  .skills-group,
   .id-card-wrap,
   .about-img-card,
   .contact-card,
